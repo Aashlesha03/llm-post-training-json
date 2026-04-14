@@ -1,0 +1,32 @@
+[
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: John Smith works at OpenAI and lives in San Francisco. His email is john.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved the movie and would watch it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Alice\", age: 25, city: \"Dallas\"",
+    "schema_hint": "{\"name\": \"string\", \"age\": \"number\", \"city\": \"string\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Seattle for April 20, 2026 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  }
+]

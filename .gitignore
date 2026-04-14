@@ -1,0 +1,12 @@
+# Ignore large model files
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Env
+.env
+
+# System
+.DS_Store

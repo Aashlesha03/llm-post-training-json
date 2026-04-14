@@ -1,0 +1,3002 @@
+[
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Priya Smith works at Meta and lives in Austin. Their email is priya.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Lee works at Google and lives in Atlanta. Their email is ankit.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Anderson works at Netflix and lives in New York. Their email is bob.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: John Johnson works at Amazon and lives in Austin. Their email is john.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Anderson works at OpenAI and lives in Atlanta. Their email is sophia.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mike Taylor works at Netflix and lives in Austin. Their email is mike.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ava Anderson works at Meta and lives in New York. Their email is ava.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sara Wilson works at Apple and lives in Dallas. Their email is sara.wilson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: David Patel works at Apple and lives in San Francisco. Their email is david.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Wilson works at Google and lives in Boston. Their email is bob.wilson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Anderson works at Meta and lives in New York. Their email is liam.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ava Taylor works at Google and lives in Chicago. Their email is ava.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Taylor works at Meta and lives in Miami. Their email is bob.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Anderson works at Amazon and lives in San Francisco. Their email is liam.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Alice Patel works at Meta and lives in San Francisco. Their email is alice.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Johnson works at Netflix and lives in Dallas. Their email is ankit.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ava Davis works at Microsoft and lives in Boston. Their email is ava.davis@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Patel works at Meta and lives in San Francisco. Their email is liam.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: James Lee works at IBM and lives in Austin. Their email is james.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sara Moore works at Netflix and lives in Dallas. Their email is sara.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mason Patel works at Apple and lives in New York. Their email is mason.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Smith works at Apple and lives in Chicago. Their email is ankit.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Neha Johnson works at Amazon and lives in Miami. Their email is neha.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Patel works at Tesla and lives in Chicago. Their email is emma.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ava Lee works at Meta and lives in Seattle. Their email is ava.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Taylor works at IBM and lives in Dallas. Their email is ankit.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Isabella Wilson works at Oracle and lives in Chicago. Their email is isabella.wilson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Patel works at Microsoft and lives in Atlanta. Their email is liam.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ethan Johnson works at OpenAI and lives in San Francisco. Their email is ethan.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: David Lee works at Netflix and lives in Miami. Their email is david.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Wilson works at Netflix and lives in Miami. Their email is bob.wilson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ava Taylor works at Meta and lives in Atlanta. Their email is ava.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: John Johnson works at IBM and lives in Dallas. Their email is john.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Johnson works at Meta and lives in Chicago. Their email is emma.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sara Moore works at OpenAI and lives in Dallas. Their email is sara.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Lee works at IBM and lives in San Francisco. Their email is sophia.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Chris Taylor works at Oracle and lives in Austin. Their email is chris.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: David Davis works at Microsoft and lives in Atlanta. Their email is david.davis@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Smith works at Oracle and lives in Boston. Their email is sophia.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ethan Smith works at Google and lives in Boston. Their email is ethan.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Chris Patel works at OpenAI and lives in Austin. Their email is chris.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Isabella Johnson works at Google and lives in Denver. Their email is isabella.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Taylor works at Microsoft and lives in Seattle. Their email is bob.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ethan Taylor works at Microsoft and lives in Dallas. Their email is ethan.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Anderson works at Netflix and lives in Austin. Their email is sophia.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mason Patel works at Meta and lives in Chicago. Their email is mason.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Moore works at IBM and lives in Denver. Their email is liam.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Priya Patel works at Amazon and lives in San Francisco. Their email is priya.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Smith works at Oracle and lives in Atlanta. Their email is emma.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Anderson works at Amazon and lives in New York. Their email is ankit.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Smith works at Amazon and lives in San Francisco. Their email is bob.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Alice Davis works at Google and lives in Atlanta. Their email is alice.davis@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Brown works at Tesla and lives in Austin. Their email is ankit.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mason Lee works at Oracle and lives in Miami. Their email is mason.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ethan Patel works at Tesla and lives in Chicago. Their email is ethan.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mike Johnson works at Google and lives in Chicago. Their email is mike.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Wilson works at Netflix and lives in Denver. Their email is liam.wilson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Alice Johnson works at OpenAI and lives in Chicago. Their email is alice.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Johnson works at Amazon and lives in Austin. Their email is emma.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mike Taylor works at Tesla and lives in Seattle. Their email is mike.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Noah Lee works at Meta and lives in Denver. Their email is noah.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Johnson works at Tesla and lives in Atlanta. Their email is ankit.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Priya Smith works at IBM and lives in New York. Their email is priya.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Patel works at Microsoft and lives in Chicago. Their email is bob.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ethan Moore works at Amazon and lives in Chicago. Their email is ethan.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Alice Lee works at Netflix and lives in New York. Their email is alice.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Olivia Brown works at Tesla and lives in Dallas. Their email is olivia.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Noah Taylor works at Tesla and lives in Seattle. Their email is noah.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mike Brown works at Amazon and lives in New York. Their email is mike.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Isabella Taylor works at OpenAI and lives in Boston. Their email is isabella.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Alice Smith works at Oracle and lives in Denver. Their email is alice.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Taylor works at Microsoft and lives in New York. Their email is sophia.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Johnson works at Microsoft and lives in San Francisco. Their email is sophia.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: James Johnson works at Amazon and lives in Chicago. Their email is james.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Priya Anderson works at Amazon and lives in Miami. Their email is priya.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: James Smith works at Oracle and lives in San Francisco. Their email is james.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Noah Anderson works at Oracle and lives in Atlanta. Their email is noah.anderson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Brown works at Amazon and lives in Boston. Their email is emma.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ankit Brown works at Netflix and lives in Seattle. Their email is ankit.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Chris Moore works at Apple and lives in San Francisco. Their email is chris.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: John Moore works at Oracle and lives in Miami. Their email is john.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Priya Johnson works at IBM and lives in Austin. Their email is priya.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sophia Brown works at Microsoft and lives in Boston. Their email is sophia.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Bob Patel works at Apple and lives in Dallas. Their email is bob.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Sara Moore works at IBM and lives in Dallas. Their email is sara.moore@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: James Taylor works at OpenAI and lives in Atlanta. Their email is james.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Chris Johnson works at Microsoft and lives in Dallas. Their email is chris.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Priya Johnson works at IBM and lives in Seattle. Their email is priya.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Neha Brown works at Oracle and lives in Austin. Their email is neha.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Patel works at Meta and lives in Atlanta. Their email is emma.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ethan Brown works at OpenAI and lives in San Francisco. Their email is ethan.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Noah Brown works at OpenAI and lives in New York. Their email is noah.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Emma Lee works at Meta and lives in Seattle. Their email is emma.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Ava Taylor works at Netflix and lives in Atlanta. Their email is ava.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: John Johnson works at Google and lives in Seattle. Their email is john.johnson@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mason Smith works at Apple and lives in Miami. Their email is mason.smith@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Mason Lee works at Netflix and lives in Seattle. Their email is mason.lee@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Alice Brown works at Apple and lives in New York. Their email is alice.brown@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Patel works at Amazon and lives in San Francisco. Their email is liam.patel@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "json_extraction",
+    "instruction": "Extract the requested information from the text and return only valid JSON.",
+    "input": "Text: Liam Taylor works at Netflix and lives in Miami. Their email is liam.taylor@example.com.",
+    "schema_hint": "{\"name\": \"string\", \"company\": \"string\", \"city\": \"string\", \"email\": \"string\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a monitor.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a monitor.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a phone.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a tablet.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a laptop.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a watch.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a speaker.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a printer.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a headphones.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a monitor.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a monitor.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a monitor.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a camera.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a keyboard.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "schema_generation",
+    "instruction": "Generate a valid JSON object that follows the provided schema. Return only JSON.",
+    "input": "Schema: {\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}. Create an example for a monitor.",
+    "schema_hint": "{\"product\": \"string\", \"price\": \"number\", \"in_stock\": \"boolean\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The movie was average and forgettable. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The movie was average and forgettable. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The movie was average and forgettable. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The movie was average and forgettable. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: It was okay, neither great nor terrible. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: This was the worst purchase I have made. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The movie was average and forgettable. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Amazing experience and excellent quality. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The item broke after one day. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I loved this product and would buy it again. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The movie was average and forgettable. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: I am disappointed with the service. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Fantastic support and fast delivery. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: The meal was fine, nothing special. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_classification",
+    "instruction": "Classify the text into one of the allowed labels and return only valid JSON.",
+    "input": "Text: Absolutely wonderful and worth the money. Allowed labels: positive, negative, neutral.",
+    "schema_hint": "{\"label\": \"positive|negative|neutral\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Denver\", \"destination\": \"Denver\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"New York\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Netflix\", \"email\": San Francisco@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"speaker\", age: 3, \"city\": \"Chicago\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Alice\", location: \"New York\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Seattle\", age: 1642, \"city\": \"Seattle\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Chicago\", age: 1141, \"city\": \"James\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Denver\", \"email\": Seattle@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Dallas\", \"destination\": \"Sophia\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"monitor\", age: 57, city: \"monitor\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 2, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 52}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 71}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Austin\", location: \"Seattle\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Denver\", age: 1356, city: \"watch\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"laptop\", age: 37, \"city\": \"Denver\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 224, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"San Francisco\", location: \"Chicago\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"camera\", age: 58, city: \"San Francisco\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Atlanta\", age: 1497, \"city\": \"Atlanta\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"Isabella\", \"price\": 55, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Oracle\", \"email\": Denver@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"Tesla\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"John\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 421}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Chicago\", \"email\": headphones@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Chris\", \"destination\": \"laptop\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Austin\", \"destination\": \"monitor\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 56}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Austin\", age: 78, \"city\": \"James\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"keyboard\", location: \"Denver\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"watch\", \"price\": 629, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Boston\", location: \"keyboard\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"headphones\", \"price\": 51, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Denver\", age: 254, city: \"Denver\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"San Francisco\", \"destination\": \"Chicago\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Ankit\", age: 27, city: \"Netflix\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"Boston\", \"price\": 11, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"monitor\", age: 45, \"city\": \"OpenAI\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"watch\", location: \"Denver\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Chicago\", age: 88, city: \"Liam\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Boston\", location: \"Meta\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"David\", \"price\": 118, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 55, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Austin\", location: \"Austin\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"phone\", age: 48, \"city\": \"Miami\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Austin\", age: 1432, city: \"Austin\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Tesla\", age: 47, city: \"Ankit\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"Chicago\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Chicago\", \"destination\": \"monitor\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Apple\", \"email\": Austin@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Denver\", location: \"New York\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"Austin\", \"price\": 492, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"IBM\", age: 31, city: \"IBM\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Miami\", age: 1569, \"city\": \"laptop\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 1081, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 48}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"phone\", \"destination\": \"Miami\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 59, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Chicago\", \"email\": Noah@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Emma\", age: 362, \"city\": \"Emma\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"laptop\", age: 46, \"city\": \"laptop\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {company: \"Dallas\", location: \"Atlanta\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"Austin\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {name: \"Atlanta\", age: 35, city: \"Oracle\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"San Francisco\", \"price\": 30, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Amazon\", \"destination\": \"Seattle\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"name\": \"Oracle\", age: 57, \"city\": \"phone\"}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"speaker\", \"destination\": \"Ethan\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"Chris\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"John\", \"destination\": \"John\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 1140, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"speaker\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"New York\", \"price\": 59, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 942, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 31, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"Dallas\", \"price\": 20, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"Denver\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 53}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {skills: [\"python\", \"ml\"], years: 75}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"product\": \"Alice\", \"price\": 41, \"in_stock\": tru}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 67, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Sara\", \"destination\": \"Apple\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"Priya\", \"destination\": \"Miami\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"price\": 49, \"currency\": USD}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"origin\": \"IBM\", \"destination\": \"Seattle\", \"date\": \"2026-04-20\", passengers: 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"city\": \"keyboard\", \"zip\": 12345",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"user\": \"Microsoft\", \"email\": New York@example.com}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "json_repair",
+    "instruction": "Fix the malformed JSON and return only valid corrected JSON.",
+    "input": "Malformed JSON: {\"a\": 1 \"b\": 2}",
+    "schema_hint": "{\"fixed_json\": \"object\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Austin for 2026-09-15 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Dallas for 2026-10-22 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Dallas for 2027-01-08 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to New York for 2026-11-03 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to San Francisco for 2026-12-14 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to San Francisco for 2026-06-12 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Miami for 2026-06-12 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Dallas for 2026-11-03 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from New York to Denver for 2026-04-20 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Boston for 2026-07-01 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Chicago for 2026-07-01 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to San Francisco for 2026-09-15 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to New York for 2026-08-10 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Atlanta for 2026-11-03 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to New York for 2026-08-10 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Miami for 2027-01-08 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Boston for 2026-07-01 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to New York for 2026-07-01 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Miami to Denver for 2026-05-05 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Miami for 2026-04-20 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Boston for 2026-10-22 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Miami to Boston for 2026-07-01 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to San Francisco for 2026-12-14 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Miami for 2026-12-14 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Chicago to Atlanta for 2026-04-20 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Dallas for 2026-04-20 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Chicago for 2026-07-01 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Miami to Boston for 2026-06-12 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Miami for 2026-09-15 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Atlanta for 2026-06-12 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Atlanta for 2026-04-20 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Austin to New York for 2026-07-01 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Dallas for 2026-12-14 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Denver for 2026-08-10 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Austin to Boston for 2026-09-15 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Dallas for 2026-05-05 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Chicago to Denver for 2026-11-03 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Seattle for 2026-11-03 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Miami for 2026-08-10 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Chicago to San Francisco for 2026-10-22 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Dallas for 2026-09-15 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Chicago for 2026-08-10 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Chicago for 2026-06-12 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Atlanta for 2026-04-20 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Miami to Chicago for 2026-08-10 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Denver for 2026-09-15 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from New York to Austin for 2027-01-08 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from New York to Austin for 2026-05-05 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Chicago for 2026-10-22 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Miami to Seattle for 2026-11-03 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Atlanta for 2026-05-05 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Boston for 2026-10-22 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Austin for 2026-05-05 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Atlanta for 2026-12-14 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to San Francisco for 2026-08-10 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Austin for 2027-01-08 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Austin for 2026-05-05 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Atlanta for 2026-06-12 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Chicago for 2026-09-15 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Miami for 2026-08-10 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Austin for 2026-09-15 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Dallas for 2026-06-12 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to New York for 2026-09-15 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Miami for 2026-06-12 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Boston for 2026-10-22 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Chicago for 2026-10-22 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Chicago for 2026-05-05 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Miami for 2026-09-15 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Seattle for 2026-06-12 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to New York for 2026-05-05 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Seattle for 2026-06-12 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Austin to Chicago for 2026-12-14 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to Boston for 2026-07-01 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Boston for 2027-01-08 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Seattle for 2027-01-08 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Chicago for 2027-01-08 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from New York to Seattle for 2026-04-20 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Austin to Denver for 2027-01-08 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Miami for 2026-08-10 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Austin for 2026-10-22 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to San Francisco for 2026-04-20 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Chicago for 2026-11-03 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Austin to Chicago for 2027-01-08 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Chicago for 2026-09-15 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Seattle to Chicago for 2026-12-14 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Austin for 2026-11-03 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Atlanta for 2026-07-01 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from San Francisco to New York for 2026-08-10 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Miami to Chicago for 2026-07-01 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Boston to Chicago for 2026-07-01 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Denver to Miami for 2026-11-03 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Atlanta for 2026-04-20 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Chicago to Miami for 2026-11-03 for 2 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Austin to Chicago for 2026-04-20 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Atlanta for 2027-01-08 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Dallas to Miami for 2026-04-20 for 1 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Chicago to Seattle for 2026-08-10 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Chicago to Boston for 2026-04-20 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from New York to Miami for 2026-07-01 for 3 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  },
+  {
+    "task_type": "tool_call_args",
+    "instruction": "Create a JSON object representing the function arguments. Return only valid JSON.",
+    "input": "Function: book_flight(origin, destination, date, passengers). User request: Book a flight from Atlanta to Dallas for 2026-05-05 for 4 passengers.",
+    "schema_hint": "{\"origin\": \"string\", \"destination\": \"string\", \"date\": \"string\", \"passengers\": \"number\"}"
+  }
+]

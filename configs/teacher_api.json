@@ -1,0 +1,5 @@
+{
+  "api_url": "http://149.165.171.140:8888/v1/chat/completions",
+  "api_key": "utsa-08GdYYyq2lzmWc02fhfMSKzv3ACPwYgq6U02BozaaupZym1wGQzJBNC59dV4wFTi",
+  "model": "Qwen/Qwen3-8B"
+}

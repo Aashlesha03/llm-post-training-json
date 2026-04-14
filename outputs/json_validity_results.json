@@ -1,0 +1,17 @@
+{
+  "checkpoint0_base": {
+    "valid_json": 23,
+    "total": 99,
+    "validity_rate": 0.2323
+  },
+  "checkpoint1_stage1": {
+    "valid_json": 51,
+    "total": 99,
+    "validity_rate": 0.5152
+  },
+  "checkpoint2_stage2": {
+    "valid_json": 51,
+    "total": 99,
+    "validity_rate": 0.5152
+  }
+}
