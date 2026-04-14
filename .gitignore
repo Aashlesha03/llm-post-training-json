@@ -1,12 +1,13 @@
-# Ignore large model files
 models/
-
-# Python
+data/alpaca_cleaned/
+data/json_teacher/
+data/json_teacher_split/
+*.arrow
+*.bin
+*.safetensors
+optimizer.pt
+scheduler.pt
+rng_state.pth
 __pycache__/
 *.pyc
-
-# Env
 .env
-
-# System
-.DS_Store
